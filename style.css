@@ -125,3 +125,75 @@ ul{
   
   
   
+/* Legacy-site move announcement: original page remains visible behind the overlay. */
+body > *:not(.move-overlay){
+  filter: blur(5px);
+  pointer-events: none;
+  user-select: none;
+}
+
+.move-overlay{
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: rgba(5, 8, 20, 0.78);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.move-card{
+  width: 100%;
+  max-width: 430px;
+  box-sizing: border-box;
+  padding: 42px 28px;
+  border: 1px solid rgba(69, 157, 255, 0.45);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #101a31, #050914);
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.45);
+}
+
+.move-brand{
+  margin-bottom: 18px;
+  color: #69b7ff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.move-card h2{
+  margin-bottom: 12px;
+  color: #fff;
+  font-size: clamp(2rem, 8vw, 2.8rem);
+  line-height: 1.1;
+  letter-spacing: 1px;
+}
+
+.move-message{
+  margin-bottom: 28px;
+  color: #c5d0e2;
+  font-size: 1rem;
+}
+
+.move-button{
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #1677d2, #168cff);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.move-button:hover,
+.move-button:focus{
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(22, 140, 255, 0.35);
+}
